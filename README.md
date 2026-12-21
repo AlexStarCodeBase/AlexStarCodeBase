@@ -6,11 +6,13 @@ Based in Silicon Valley, I explore how artificial intelligence can transform the
 
 My background spans hardware engineering operations, product commercialization, XR technologies, and AI product design. I am particularly interested in turning emerging technologies into practical, intuitive, and human-centered products.
 
+**[Try the AXIOM demo](https://alexstarcodebase.github.io/axiom-showcase/)** · **[LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/)**
+
 ## What I'm Building
 
 | Project | Focus | Status |
 |---|---|---|
-| AXIOM | AI-native intent-based human-computer interaction | In development |
+| [AXIOM](https://alexstarcodebase.github.io/axiom-showcase/) | Gesture-first macOS interaction: point at a file, preview the action, confirm with a pinch | Working prototype, [browser demo](https://alexstarcodebase.github.io/axiom-showcase/) |
 | Repair Atlas | Multilingual AI-powered repair knowledge discovery | Early-stage development |
 | Beyond Vision | Computational imaging and AI-augmented perception | Research & experimentation |
 
@@ -28,7 +30,10 @@ My background spans hardware engineering operations, product commercialization, 
 
 - XR hardware commercialization and business development
 - Hardware engineering operations and after-sales systems
-- Stanford AI Design Certificate
+- MBA, USC Marshall School of Business
+- Bachelor's degree in Mechanical Engineering, UC Irvine
+- Project Management Professional (PMP)
+- UI/UX Design for AI Products, Stanford Online
 - Cross-functional product and program execution
 
 ## My Product Philosophy
@@ -39,4 +44,4 @@ I believe AI should not simply automate existing workflows — it should enable 
 
 ## Let's Connect
 
-Open to collaboration, product discussions, and opportunities in AI product management, applied AI, and emerging technologies.
+I'm always happy to talk about AI products, human-AI interaction, and hardware. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/).
