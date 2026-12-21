@@ -6,14 +6,14 @@ Based in Silicon Valley, I explore how artificial intelligence can transform the
 
 My background spans hardware engineering operations, product commercialization, XR technologies, and AI product design. I am particularly interested in turning emerging technologies into practical, intuitive, and human-centered products.
 
-**[Try the AXIOM demo](https://alexstarcodebase.github.io/axiom-showcase/)** · **[LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/)**
+**[Try the AXIOM demo](https://alexstarcodebase.github.io/axiom-showcase/)** · **[Try Repair Atlas](https://alexstarcodebase.github.io/repair-atlas/)** · **[LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/)**
 
 ## What I'm Building
 
 | Project | Focus | Status |
 |---|---|---|
 | [AXIOM](https://alexstarcodebase.github.io/axiom-showcase/) | Gesture-first macOS interaction: point at a file, preview the action, confirm with a pinch | Working prototype, [browser demo](https://alexstarcodebase.github.io/axiom-showcase/) |
-| Repair Atlas | Multilingual AI-powered repair knowledge discovery | Early-stage development |
+| [Repair Atlas](https://alexstarcodebase.github.io/repair-atlas/) | Interactive 3D repair guide for coffee machines and cars, in Chinese and English, with linked sources | Public beta, [open the app](https://alexstarcodebase.github.io/repair-atlas/) · [source](https://github.com/AlexStarCodeBase/repair-atlas) |
 | Beyond Vision | Computational imaging and AI-augmented perception | Research & experimentation |
 
 ## Areas of Interest
