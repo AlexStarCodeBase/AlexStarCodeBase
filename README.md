@@ -1,47 +1,17 @@
-# Hi, I'm Alex Chen
+# Alex Chen
 
-### AI Product Builder | Human-AI Interaction | Hardware × Software
+I use AI to prototype and test consumer tools. I’m especially interested in how software handles uncertainty, from a vague search query to a hand gesture that could select the wrong file.
 
-Based in Silicon Valley, I explore how artificial intelligence can transform the way people interact with technology and the physical world.
+## Repair Atlas · [Try the beta](https://alexstarcodebase.github.io/repair-atlas/) · [Source](https://github.com/AlexStarCodeBase/repair-atlas)
 
-My background spans hardware engineering operations, product commercialization, XR technologies, and AI product design. I am particularly interested in turning emerging technologies into practical, intuitive, and human-centered products.
+**How do you search for a part you can’t name?** Point to it in 3D and describe the symptom in English or Chinese. Repair Atlas covers 19 espresso machines and 38 car models.
 
-**[Try the AXIOM demo](https://alexstarcodebase.github.io/axiom-showcase/)** · **[Try Repair Atlas](https://alexstarcodebase.github.io/repair-atlas/)** · **[LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/)**
+I designed the guide to cite sources, flag uncertain matches, and stop when a symptom suggests danger. For the Breville Bambino, I built a step-by-step check for when no water comes out. [Tests cover 161 paths](https://github.com/AlexStarCodeBase/repair-atlas/blob/main/tests/flows.test.js) through that single flow.
 
-## What I'm Building
+## AXIOM · [Try the simulation](https://alexstarcodebase.github.io/axiom-showcase/#demo) · [Case study](https://alexstarcodebase.github.io/axiom-showcase/#case-study)
 
-| Project | Focus | Status |
-|---|---|---|
-| [AXIOM](https://alexstarcodebase.github.io/axiom-showcase/) | Gesture-first macOS interaction: point at a file, preview the action, confirm with a pinch | Working prototype, [browser demo](https://alexstarcodebase.github.io/axiom-showcase/) |
-| [Repair Atlas](https://alexstarcodebase.github.io/repair-atlas/) | Interactive 3D repair guide for coffee machines and cars, in Chinese and English, with linked sources | Public beta, [open the app](https://alexstarcodebase.github.io/repair-atlas/) · [source](https://github.com/AlexStarCodeBase/repair-atlas) |
-| Beyond Vision | Computational imaging and AI-augmented perception | Research & experimentation |
+**What if your hand drifts just as you open a file?** In my macOS prototype, the first pinch locks the target. A second pinch opens it. An open palm cancels.
 
-## Areas of Interest
+After camera trials exposed aiming difficulties, I widened the target area and lowered the tracking zone. The browser version uses sample files and simulated gestures. [Demo code](https://github.com/AlexStarCodeBase/axiom-showcase)
 
-- AI Product Management
-- Human-AI Interaction
-- Agentic AI and Intelligent Interfaces
-- Multimodal AI
-- AI-powered Hardware
-- Computational Imaging
-- Product Strategy and Commercialization
-
-## My Background
-
-- XR hardware commercialization and business development
-- Hardware engineering operations and after-sales systems
-- MBA, USC Marshall School of Business
-- Bachelor's degree in Mechanical Engineering, UC Irvine
-- Project Management Professional (PMP)
-- UI/UX Design for AI Products, Stanford Online
-- Cross-functional product and program execution
-
-## My Product Philosophy
-
-Start with a real human problem. Understand the technology. Build a prototype. Measure the results. Iterate toward meaningful impact.
-
-I believe AI should not simply automate existing workflows — it should enable better ways of interacting with information, machines, and the world around us.
-
-## Let's Connect
-
-I'm always happy to talk about AI products, human-AI interaction, and hardware. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/).
+San Francisco Bay Area · Previously at DJI · MBA, USC Marshall · [LinkedIn](https://www.linkedin.com/in/alex-chen-zejian/)
